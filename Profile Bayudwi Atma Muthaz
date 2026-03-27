@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bayudwi Atma Muthaz | Marketing & Operations Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background: radial-gradient(circle at top right, #1e293b, #0f172a);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .sidebar-line::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 4px;
+            background: #3b82f6;
+            border-radius: 2px;
+        }
+
+        /* Profile Image Animation */
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(2deg); }
+            50% { transform: translateY(-10px) rotate(0deg); }
+            100% { transform: translateY(0px) rotate(2deg); }
+        }
+        .profile-float {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter">BAYU<span class="text-blue-600">MUTHAZ</span></span>
+            <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-wider">
+                <a href="#home" class="hover:text-blue-600 transition">Beranda</a>
+                <a href="#experience" class="hover:text-blue-600 transition">Pengalaman</a>
+                <a href="#internship" class="hover:text-blue-600 transition">Praktik Kuliah</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Keahlian</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <button class="md:hidden text-2xl" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] hidden flex flex-col items-center justify-center space-y-8 text-2xl font-bold">
+        <button class="absolute top-6 right-6" onclick="document.getElementById('mobile-menu').classList.add('hidden')"><i class="fa-solid fa-xmark"></i></button>
+        <a href="#home" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Beranda</a>
+        <a href="#experience" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Pengalaman</a>
+        <a href="#internship" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Praktik Kuliah</a>
+        <a href="#skills" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Keahlian</a>
+        <a href="#contact" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Kontak</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center pt-20 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 relative z-10">
+                <div class="inline-block px-4 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 font-bold text-xs uppercase tracking-widest">
+                    Marketing & Operations Professional
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold section-title leading-tight">
+                    Bayudwi Atma Muthaz
+                </h1>
+                <p class="text-lg text-slate-400 leading-relaxed max-w-lg">
+                    Lulusan S1 K3 dengan 6+ tahun pengalaman di industri pertambangan. Ahli dalam manajemen operasional, administrasi data keuangan, dan cost control yang didukung kemampuan multimedia digital.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#experience" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold transition flex items-center gap-2">
+                        Eksplorasi Pengalaman <i class="fa-solid fa-chevron-down text-xs"></i>
+                    </a>
+                    <a href="#contact" class="bg-white/5 hover:bg-white/10 border border-white/10 px-8 py-4 rounded-xl font-bold transition">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end relative">
+                <!-- Background Decoration -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
+                
+                <div class="relative profile-float">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-[2.5rem] blur opacity-30"></div>
+                    <div class="relative w-72 h-80 md:w-80 md:h-[28rem] bg-slate-800 rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
+                         <!-- Profile Image dari User -->
+                         <img src="Foto Bayudwi Atma Muthaz.jpg" alt="Bayudwi Atma Muthaz" class="w-full h-full object-cover object-top hover:scale-105 transition duration-700" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                         
+                         <!-- Fallback icon jika image gagal muat -->
+                         <div class="hidden absolute inset-0 items-center justify-center bg-slate-800">
+                            <i class="fa-solid fa-user-tie text-9xl text-slate-700"></i>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl font-bold section-title mb-4">Pengalaman Profesional</h2>
+                    <p class="text-slate-500">Rekam jejak karier saya dalam mendukung operasional dan pemasaran di industri pertambangan.</p>
+                </div>
+                <div class="text-blue-600 font-bold flex items-center gap-2">
+                    <span class="text-4xl">6+</span> <span class="text-xs uppercase leading-none">Tahun<br>Pengalaman</span>
+                </div>
+            </div>
+
+            <div class="grid gap-12">
+                <!-- Job 1 -->
+                <div class="relative pl-8 sidebar-line">
+                    <div class="flex flex-wrap justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900">Staff Marketing</h3>
+                            <p class="text-blue-600 font-semibold">PT. Anindya Wiraputra Konsult | 2021 – 2025</p>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8 text-slate-600">
+                        <ul class="space-y-3 list-disc pl-5">
+                            <li>Menyusun penawaran jasa, kontrak, penagihan proforma, invoice, dan faktur pajak.</li>
+                            <li>Mengelola pelaporan pembayaran, outstanding, PPh 23, serta Sales Order (SO).</li>
+                            <li>Penyusunan Rencana Anggaran Biaya (RAB) Operasional.</li>
+                        </ul>
+                        <ul class="space-y-3 list-disc pl-5">
+                            <li>Berperan aktif dalam pemasaran jasa survey dan layanan teknis.</li>
+                            <li>Menjalin komunikasi strategis dengan klien terkait dokumen persyaratan dan aspek teknis pekerjaan.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative pl-8 sidebar-line">
+                    <div class="flex flex-wrap justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900">Staff Operasional</h3>
+                            <p class="text-blue-600 font-semibold">PT. Anindya Wiraputra Konsult | 2020 – 2021</p>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8 text-slate-600">
+                        <ul class="space-y-3 list-disc pl-5">
+                            <li>Menyusun SPK (Surat Perintah Kerja), laporan harian, dan Laporan Pertanggungjawaban (LPJ).</li>
+                        </ul>
+                        <ul class="space-y-3 list-disc pl-5">
+                            <li>Monitoring kegiatan tim sampling lapangan dan koordinasi lintas departemen untuk kelancaran operasional.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative pl-8 sidebar-line">
+                    <div class="flex flex-wrap justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900">Staff ARC Laboratorium</h3>
+                            <p class="text-blue-600 font-semibold">PT. Anindya Wiraputra Konsult | 2019 – 2020</p>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8 text-slate-600">
+                        <ul class="space-y-3 list-disc pl-5">
+                            <li>Bertanggung jawab atas penerbitan sertifikat CoW, CoQ, CoO, dan DSR sesuai standar operasional laboratorium.</li>
+                        </ul>
+                        <ul class="space-y-3 list-disc pl-5">
+                            <li>Bertindak sebagai <i>Document Control</i> untuk menjamin keakuratan data guna mendukung proses audit.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Internship Section (K3 Focus) -->
+    <section id="internship" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold section-title mb-4">Praktik Kuliah & Latar Belakang Akademik</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">Pengalaman lapangan selama masa pendidikan S1 Kesehatan Lingkungan & K3.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition">
+                    <span class="text-blue-400 text-xs font-bold uppercase block mb-2">2016</span>
+                    <h4 class="font-bold mb-3">PT Antam</h4>
+                    <p class="text-sm text-slate-400">Implementasi sistem manajemen K3 pada operasional pertambangan.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition">
+                    <span class="text-blue-400 text-xs font-bold uppercase block mb-2">2015</span>
+                    <h4 class="font-bold mb-3">PT Vale Indonesia Tbk</h4>
+                    <p class="text-sm text-slate-400">Penelitian sistem Instalasi Pengolahan Air Limbah (IPAL).</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition">
+                    <span class="text-blue-400 text-xs font-bold uppercase block mb-2">2015</span>
+                    <h4 class="font-bold mb-3">PT Panca Logam Makmur</h4>
+                    <p class="text-sm text-slate-400">Analisis ergonomi, stres kerja, dan identifikasi dampak lingkungan.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition">
+                    <span class="text-blue-400 text-xs font-bold uppercase block mb-2">2014</span>
+                    <h4 class="font-bold mb-3">Konawe Selatan</h4>
+                    <p class="text-sm text-slate-400">Edukasi PHBS dan instalasi IPAL rumah tangga.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold section-title mb-4">Keahlian Teknis & Digital</h2>
+                <p class="text-slate-500">Mendukung efisiensi bisnis dengan alat bantu digital modern.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Data & Admin -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm card-hover border border-slate-200">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-file-invoice-dollar text-xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Data & Keuangan</h4>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-500"></i> MS Excel (Expert) & Word</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-500"></i> Sistem ERP & Cloud Database</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-500"></i> Cost Control & RAB</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-500"></i> Manajemen Arsip Digital</li>
+                    </ul>
+                </div>
+
+                <!-- Creative Multimedia -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm card-hover border border-slate-200">
+                    <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-palette text-xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Multimedia Kreatif</h4>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-500"></i> Canva & Adobe Photoshop</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-500"></i> Adobe Premiere Pro</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-500"></i> Fotografi & Videografi</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-500"></i> Copywriting Profesional</li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills & Languages -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm card-hover border border-slate-200">
+                    <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-language text-xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Bahasa & Komunikasi</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="font-semibold">Mandarin (HSK 3)</span>
+                            <span class="text-slate-400 italic">Conversational</span>
+                        </div>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="font-semibold">English</span>
+                            <span class="text-slate-400 italic">Conversational</span>
+                        </div>
+                        <div class="pt-2 border-t border-slate-100 mt-4">
+                            <p class="text-xs text-slate-400 font-bold uppercase mb-2">Karakter Kerja</p>
+                            <p class="text-sm text-slate-600">Multitasking, Adaptif terhadap perubahan, Koordinasi lintas tim.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification Badges -->
+    <section class="py-12 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 overflow-hidden">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition duration-500">
+                <span class="font-bold text-lg tracking-widest text-slate-400">ISO/IEC17025:2017</span>
+                <span class="font-bold text-lg tracking-widest text-slate-400">WEBINAR-KEMNAKER RI</span>
+                <span class="font-bold text-lg tracking-widest text-slate-400">HSK 3 MANDARIN</span>
+                <span class="font-bold text-lg tracking-widest text-slate-400">WEBINAR-FIRE FIGHTING</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-blue-600 rounded-[3rem] p-12 text-white relative overflow-hidden shadow-2xl shadow-blue-200">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center relative z-10">
+                    <div>
+                        <h2 class="text-4xl font-bold section-title mb-6">Hubungi Saya</h2>
+                        <p class="text-blue-100 text-lg mb-8 leading-relaxed">
+                            Terbuka untuk peluang kerja baru, kolaborasi proyek, atau diskusi mengenai manajemen operasional industri pertambangan.
+                        </p>
+                        <div class="space-y-6">
+                            <a href="mailto:Bayumuthaz94@gmail.com" class="flex items-center gap-4 group">
+                                <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white/20 transition">
+                                    <i class="fa-solid fa-envelope text-xl"></i>
+                                </div>
+                                <span class="text-lg">Bayumuthaz94@gmail.com</span>
+                            </a>
+                            <a href="tel:+6285395430942" class="flex items-center gap-4 group">
+                                <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white/20 transition">
+                                    <i class="fa-solid fa-phone text-xl"></i>
+                                </div>
+                                <span class="text-lg">+62-853-9543-0942</span>
+                            </a>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <span class="text-lg">Kendari, Sulawesi Tenggara</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 text-slate-900 shadow-xl">
+                        <form class="space-y-4" onsubmit="event.preventDefault();">
+                            <input type="text" placeholder="Nama Lengkap" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition">
+                            <input type="email" placeholder="Alamat Email" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition">
+                            <textarea rows="4" placeholder="Pesan Anda" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition"></textarea>
+                            <button class="w-full bg-slate-900 text-white font-bold py-4 rounded-2xl hover:bg-slate-800 transition shadow-lg">Kirim Sekarang</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <footer class="mt-20 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-slate-400 text-sm italic">"Precision in data, efficiency in operations."</p>
+                <div class="flex gap-6">
+                    <a href="#" class="text-slate-400 hover:text-blue-600 transition text-xl"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="text-slate-400 hover:text-blue-600 transition text-xl"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="text-slate-400 hover:text-blue-600 transition text-xl"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+                <p class="text-slate-400 text-sm">&copy; 2025 Bayudwi Atma Muthaz.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll adjustment for fixed navbar
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
